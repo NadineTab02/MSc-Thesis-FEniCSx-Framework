@@ -529,7 +529,7 @@ class ForwardPlotter:
         point = self.points_data_forward[ind]
         
         # Diagnostic print
-        print(f"\n{'='*50}")
+        print(f"\n{'-'*50}")
         print(f"CLICKED POINT {len(self.clicked_points_forward)+1}:")
         print(f"  f = {point['f']:.2f} Hz")
         print(f"  k = {point['k']:.6f} (π/a)")
