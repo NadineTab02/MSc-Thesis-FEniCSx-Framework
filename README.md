@@ -29,10 +29,13 @@ Runs:
 - plot_forward.py : Plot forward results
 - plot_inverse.py : Plot inverse results
 
+STEP files:
+- Three example STEP files used in the thesis, available to use to become familiar with the framework. 
+
 ## Usage
 
 1. Place your geometry as `.step` file
-2. Configure `run_forward.py` / `run_inverse.py` along with mesh_generator with your settings
+2. Configure `run_forward.py` / `run_inverse.py` along with mesh_generator with your settings for the geometry
 3. Run: `run_forward.py` / `run_inverse.py`
 4. Plot: `plot_forward.py` / `plot_inverse.py`
 
